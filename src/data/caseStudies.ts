@@ -19,7 +19,7 @@ export const caseStudies: CaseStudy[] = [
     year: "2026",
     role: "Design and development",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    liveUrl: "https://velar-sepia.vercel.app/",
+    liveUrl: "https://vela.orvilyn.com",
     gallery: [
       {
         src: "/work/vela/matcher.webp",
@@ -55,7 +55,7 @@ export const caseStudies: CaseStudy[] = [
       text: "Every booking button on the page—from the protocol matcher, treatment cards, and mobile sticky bar—passes the exact matched clinical plan straight into the booking drawer. By the time a lead lands in the clinic’s queue, the coordinator already knows their concern, downtime preference, and price tier.",
     },
     outcome:
-      "Deployed live on Vercel at velar-sepia.vercel.app as a flagship automated booking showcase for high-ticket clinical and appointment-based businesses.",
+      "Live at vela.orvilyn.com as a flagship automated booking showcase for high-ticket clinical and appointment-based businesses.",
   },
   {
     slug: "cevo",
