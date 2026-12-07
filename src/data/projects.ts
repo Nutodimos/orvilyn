@@ -11,33 +11,40 @@ export interface ProjectItem {
 
 export const projects: ProjectItem[] = [
   {
+    slug: "vela-skin-laser",
+    title: "Vela Skin & Laser",
+    outcome:
+      "An automated consultation and booking flow for a SoHo dermatology clinic — protocol matching, transparent pricing, and a two-step slot reservation.",
+    tags: ["Automated booking", "Website"],
+    live: true,
+    badge: "Live site",
+    image: "/work/orvane-vela-work-card.webp",
+    imageAlt:
+      "Vela Skin & Laser desktop hero and two-step clinical protocol matcher with live pricing",
+  },
+  {
     slug: "ironclad-hvac",
     title: "Ironclad HVAC",
-    outcome: "A heating and cooling website built to turn emergency breakdowns into dispatched service calls.",
-    tags: ["Website"],
+    outcome:
+      "A heating and cooling website built to turn emergency breakdowns into dispatched service calls.",
+    tags: ["Automated booking", "Website"],
     live: true,
     badge: "Live site",
     image: "/work/orvane-ironclad-work-card-v2.webp",
-    imageAlt: "Ironclad HVAC emergency dispatch bar, booking intake, and service area map",
-  },
-  {
-    slug: "cevo",
-    title: "CeVo",
-    outcome: "Secure, transparent online elections for organizations, with real-time results.",
-    tags: ["Web app", "SaaS"],
-    live: false, // TODO: set to true only if CeVo is live in production.
-    image: "/work/orvane-cevo-work-card.webp",
-    imageAlt: "CeVo election dashboard and landing page",
+    imageAlt:
+      "Ironclad HVAC emergency dispatch bar, booking intake, and service area map",
   },
   {
     slug: "hadeholla",
     title: "Hadeholla",
-    outcome: "A mobile-first booking site for a Lagos event planner that sends qualified inquiries straight to WhatsApp.",
-    tags: ["Website"],
+    outcome:
+      "A mobile-first booking site for a Lagos event planner that sends qualified inquiries straight to WhatsApp.",
+    tags: ["Automated booking", "Website"],
     live: true,
     badge: "Live site",
     image: "/work/orvane-hadeholla-work-card-v3.webp",
-    imageAlt: "Hadeholla event planning showcase and instant WhatsApp consultation booking flow",
+    imageAlt:
+      "Hadeholla event planning showcase and instant WhatsApp consultation booking flow",
   },
   {
     slug: "ahefss-archive",

@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { useReducedMotion } from "framer-motion";
 
 const items = [
+  "Automated booking flows",
   "Websites",
   "Web apps",
   "Internal tools",

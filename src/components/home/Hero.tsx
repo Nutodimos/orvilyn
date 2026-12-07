@@ -33,8 +33,8 @@ export function Hero() {
             {/* Subline */}
             <div className="mt-6 hero-enter-desc">
               <p className="text-[var(--muted)] text-xl leading-relaxed max-w-[32rem]">
-                Websites, apps, and tools that work, with motion that makes them
-                feel alive.
+                Automated booking flows, websites, and tools that turn visitors
+                into booked clients — with motion that makes them feel alive.
               </p>
             </div>
 

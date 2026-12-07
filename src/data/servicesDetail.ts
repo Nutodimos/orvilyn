@@ -17,15 +17,16 @@ export const buildServices: BuildServiceItem[] = [
     id: "websites",
     number: "01",
     icon: "Globe",
-    title: "A website that does its job.",
-    description: "Shows what you sell and gets people to call, order, or book.",
-    tech: "Websites",
+    title: "A booking flow that fills your calendar.",
+    description:
+      "Qualifies visitors, shows clear pricing, and books them in without phone tag.",
+    tech: "Automated booking flows",
     goodFor:
-      "Shops, clinics, restaurants, consultants, and anyone who needs to be found and trusted.",
+      "Clinics, medspas, home-service contractors, event planners, and any business tired of chasing leads manually.",
     gets: [
-      "A design that looks like your business, not a template",
-      "Pages that load fast on any phone",
-      "Call, book, or order buttons that actually work",
+      "Interactive intake that matches visitors to the right service and price before they book",
+      "Fast, mobile-first scheduling flows built around how your clients actually book",
+      "Refundable holds, WhatsApp handoffs, or live calendar slots that cut down no-shows",
       "Help at launch, and support after",
     ],
     timeline: "Usually 2 to 4 weeks",

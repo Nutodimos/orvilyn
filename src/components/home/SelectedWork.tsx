@@ -12,7 +12,7 @@ export function SelectedWork() {
       <div className="max-w-[1200px] mx-auto px-5 md:px-8">
         <SectionHeading
           title="Selected work"
-          subtitle="A few things we’ve built and shipped."
+          subtitle="Automated booking flows and client tools we’ve built and shipped."
           align="left"
         />
 

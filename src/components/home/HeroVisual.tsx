@@ -142,10 +142,10 @@ export function HeroVisual() {
           <div className="w-2 h-2 rounded-full bg-[var(--ink)]/20" />
         </div>
         <Image
-          src="/work/orvane-cevo-hero.webp"
+          src="/work/orvane-vela-hero.webp"
           width={900}
-          height={652}
-          alt="CeVo admin dashboard showing live election turnout and verified voter activity"
+          height={488}
+          alt="Vela Skin & Laser hero showing transparent treatment pricing and skin assessment booking"
           className="block w-full h-auto"
           sizes="(max-width: 768px) 70vw, (max-width: 1024px) 60vw, 340px"
           priority
@@ -164,39 +164,45 @@ export function HeroVisual() {
         }`}
       >
         <Image
-          src="/work/orvane-nutopass-phone.webp"
+          src="/work/orvane-vela-phone.webp"
           width={376}
           height={857}
-          alt="NutoPass mobile dashboard showing today’s attendance"
+          alt="Vela Skin & Laser mobile booking experience with sticky protocol bar"
           className="block h-full w-full object-cover object-top"
           sizes="(max-width: 768px) 30vw, 150px"
         />
       </motion.div>
 
-      {/* FRAME C: DARK APP WINDOW */}
+      {/* FRAME C: BOOKING DRAWER WINDOW */}
       <motion.div
         style={
           isInteractive
             ? { x: cX, y: cY, rotateX: cRotX, rotateY: cRotY }
             : undefined
         }
-        className={`absolute w-[50%] bottom-[8%] left-[12%] bg-[#0d1117] border border-white/15 rounded-[18px] shadow-[0_22px_45px_rgba(0,0,0,0.32)] overflow-hidden z-20 ${
+        className={`absolute w-[52%] bottom-[6%] left-[10%] bg-[var(--surface)] border border-[var(--line)] rounded-[18px] shadow-[0_22px_45px_rgba(31,27,22,0.22)] overflow-hidden z-20 ${
           isFloat ? "animate-hero-float-c" : ""
         }`}
       >
-        {/* Dark window top bar */}
-        <div className="h-[22px] border-b border-white/10 px-2.5 flex items-center gap-1.5 bg-[#161b22]/90">
-          <div className="w-1.5 h-1.5 rounded-full bg-white/25" />
-          <div className="w-1.5 h-1.5 rounded-full bg-white/25" />
-          <div className="w-1.5 h-1.5 rounded-full bg-white/25" />
+        {/* Booking card top bar */}
+        <div className="h-[24px] border-b border-[var(--line)] px-3 flex items-center justify-between bg-[var(--bg)]">
+          <div className="flex items-center gap-1.5">
+            <div className="w-1.5 h-1.5 rounded-full bg-[var(--orange)]" />
+            <span className="text-[10px] font-semibold tracking-tight text-[var(--ink)]">
+              Live slot picker
+            </span>
+          </div>
+          <span className="text-[9px] font-medium text-[var(--muted)]">
+            Vela · SoHo
+          </span>
         </div>
         <Image
-          src="/work/orvane-events-portal-hero.webp"
+          src="/work/orvane-vela-drawer.webp"
           width={750}
-          height={349}
-          alt="Events operations dashboard showing new leads and confirmed bookings"
+          height={480}
+          alt="Vela Skin & Laser automated booking drawer with date selection and provider time slots"
           className="block w-full h-auto"
-          sizes="(max-width: 768px) 50vw, 260px"
+          sizes="(max-width: 768px) 52vw, 270px"
         />
       </motion.div>
     </div>

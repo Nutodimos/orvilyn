@@ -12,9 +12,10 @@ export const services: ServiceItem[] = [
   {
     group: "build",
     icon: "Globe",
-    title: "A website that does its job.",
-    description: "Shows what you sell and gets people to call, order, or book.",
-    tech: "Websites",
+    title: "A booking flow that fills your calendar.",
+    description:
+      "Qualifies visitors, shows clear pricing, and books them in without phone tag.",
+    tech: "Automated booking flows",
   },
   {
     group: "build",

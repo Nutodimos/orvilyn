@@ -15,6 +15,49 @@ export type CaseStudy = {
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: "vela-skin-laser",
+    year: "2026",
+    role: "Design and development",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    liveUrl: "https://velar-sepia.vercel.app/",
+    gallery: [
+      {
+        src: "/work/vela/matcher.webp",
+        alt: "Vela Skin & Laser two-step protocol matcher showing matched laser plan and transparent pricing",
+        width: 1200,
+        height: 750,
+      },
+      {
+        src: "/work/vela/booking-drawer.webp",
+        alt: "Vela Skin & Laser slide-over booking drawer with date selection, provider times, and $50 refundable hold",
+        width: 1200,
+        height: 750,
+      },
+    ],
+    highlights: [
+      "Two-step protocol matcher that pairs skin concerns and recovery window with exact pricing",
+      "Slide-over booking drawer with date picking, provider slots, and a $50 refundable hold",
+      "Context-aware mobile sticky bar that carries the matched treatment straight into booking",
+    ],
+    summary:
+      "An automated booking and self-triage funnel for a SoHo dermatology and laser clinic that turns curious visitors into pre-qualified, confirmed consultations.",
+    problem:
+      "Most aesthetics and dermatology clinics lose bookings before anyone ever picks a time. Prices are hidden behind “call for a quote,” visitors don’t know which laser fits their skin tone or downtime, and generic contact forms dump unqualified leads onto a front desk that has to chase people over the phone.",
+    built: [
+      "A two-step interactive protocol matcher where visitors pick their skin priority and recovery window to see exact session counts, clinical device pairings, and single, series, and 0% APR monthly pricing",
+      "A slide-over consultation booking drawer pre-filled with whichever treatment the visitor matched or clicked, moving smoothly from contact details to live date and provider time slots",
+      "A $50 refundable consultation hold flow that filters out no-shows while reassuring patients the hold credits 100% toward treatment",
+      "An inline SMS plan breakdown capture for visitors who want pricing texted to them before committing to a slot",
+      "A mobile-first sticky booking bar that updates live as visitors switch protocols so the path to book is always one tap away",
+    ],
+    interesting: {
+      title: "Pre-qualifying patients before they ever pick a slot",
+      text: "Every booking button on the page—from the protocol matcher, treatment cards, and mobile sticky bar—passes the exact matched clinical plan straight into the booking drawer. By the time a lead lands in the clinic’s queue, the coordinator already knows their concern, downtime preference, and price tier.",
+    },
+    outcome:
+      "Deployed live on Vercel at velar-sepia.vercel.app as a flagship automated booking showcase for high-ticket clinical and appointment-based businesses.",
+  },
+  {
     slug: "cevo",
     year: "2026",
     role: "Design and development",
